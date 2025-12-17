@@ -1,0 +1,22 @@
+{
+    "CompositeTasks": [
+      {
+        "FloorPlan": 1,
+        "ID": 1,
+        "Goal Condition": "STATE(apple, sliced): 1, INSIDE(apple, trash): 1, ON(bread, plate): 1, INSIDE(plate, fridge): 1",
+        "Instruction": "slice the apple, throw the Tomato in the trash, place the bread slices on a plate, put the plate in the fridge."
+      },
+      {
+        "FloorPlan": 28,
+        "ID": 7,
+        "Goal Condition": "STATE(Lettuce, sliced): 1, INSIDE(Lettuce, plate): 1, STATE(Lettuce, cooked): 1, ON(Lettuce, plate): 1, INSIDE(plate, sink): 1",
+        "Instruction": "Chop an Lettuce, put the chopped Lettuce in a pan, cook the Lettuce, place the cooked Lettuce on a plate, put the plate in the sink."
+      },
+      {
+        "FloorPlan": 28,
+        "ID": 10,
+        "Goal Condition": "TOGGLEON(StoveBurner): 1, ON(pot, StoveBurner): 1, STATE(pot, filled): 1, TOGGLEOFF(StoveBurner): 1, ON(pot, countertop): 1",
+        "Instruction": "Turn on the StoveBurner, place a pot on the StoveBurner, fill the pot with water, turn off the StoveBurner, place the pot on the countertop."
+      }
+    ]
+  }

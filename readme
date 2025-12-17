@@ -1,0 +1,124 @@
+# Double-Feedback Robotics Framework
+
+This project implements an LLM-driven robotics control framework using the **AI2-THOR** simulator. It utilizes a "Double-Feedback" loop where an LLM (OpenAI GPT) generates high-level plans, and a local Knowledge Graph verifies feasibility and tracks state changes.
+
+## 📂 Project Structure
+
+* **`main.py`**: The entry point. Loads tasks, queries the planner, executes actions in the sim, and verifies results.
+* **`karma_sim.py`**: The simulator wrapper. Handles robot movement, object interaction, and physics.
+* **`planner.py`**: Interacts with the OpenAI API to convert natural language instructions into executable steps.
+* **`knowledge_graph.py`**: Maintains a graph of the robot's skills and the environment state to ensure plan feasibility.
+* **`representation.py`**: Verifies if the final state matches the goal conditions (e.g., is the apple actually on the table?).
+* **`task_loader.py`**: Parses JSON task files.
+
+## 🛠️ Prerequisites
+
+### 1. System Dependencies (FFmpeg)
+This project requires **FFmpeg** to generate videos of the robot's actions.
+
+* **Ubuntu/WSL:**
+    ```bash
+    sudo apt update
+    sudo apt install ffmpeg
+    ```
+* **Windows:** Download from [ffmpeg.org](https://ffmpeg.org/download.html) and add it to your System PATH.
+* **Mac:** `brew install ffmpeg`
+
+### 2. Python Dependencies
+Install the required libraries:
+```bash
+pip install -r requirements.txt
+
+# Double-Feedback Robotics Framework
+
+This project implements an LLM-driven robotics control framework using the **AI2-THOR** simulator. It utilizes a "Double-Feedback" loop where an LLM (OpenAI GPT) generates high-level plans, and a local Knowledge Graph verifies feasibility and tracks state changes.
+
+###  📂 Project Structure
+
+* **`main.py`**: The entry point. Loads tasks, queries the planner, executes actions in the sim, and verifies results.
+* **`karma_sim.py`**: The simulator wrapper. Handles robot movement, object interaction, and physics.
+* **`planner.py`**: Interacts with the OpenAI API to convert natural language instructions into executable steps.
+* **`knowledge_graph.py`**: Maintains a graph of the robot's skills and the environment state to ensure plan feasibility.
+* **`representation.py`**: Verifies if the final state matches the goal conditions (e.g., is the apple actually on the table?).
+* **`task_loader.py`**: Parses JSON task files.
+
+## 🛠️ Prerequisites
+
+### 1. System Dependencies (FFmpeg)
+This project requires **FFmpeg** to generate videos of the robot's actions.
+
+* **Ubuntu/WSL:**
+    ```bash
+    sudo apt update
+    sudo apt install ffmpeg
+    ```
+* **Windows:** Download from [ffmpeg.org](https://ffmpeg.org/download.html) and add it to your System PATH.
+* **Mac:** `brew install ffmpeg`
+
+### 2. Python Dependencies
+Install the required libraries:
+```bash
+pip install -r requirements.txt
+```
+Configuration
+You must create a config.py file in the root directory to store your API keys and settings.
+
+Create config.py:
+
+Python
+
+# config.py
+
+# Your OpenAI API Key
+OPENAI_API_KEY = "sk-..." 
+
+# Model to use (e.g., gpt-4o, gpt-4-turbo)
+MODEL_NAME = "gpt-4o" 
+
+# Simulator Settings
+SCENE_NAME = "FloorPlan1"
+VIDEO_OUTPUT = "videos/"
+REACH_LIMIT = 1.5
+
+
+
+# How to Run
+Define Tasks: Ensure you have a simple_tasks.json file. Example:
+
+JSON
+
+{
+  "SimpleTasks": [
+    {
+      "ID": 1,
+      "Instruction": "Put the apple on the table",
+      "Goal Condition": "ON(Apple, DiningTable): 1",
+      "FloorPlan": 1
+    }
+  ]
+}
+
+
+# Start the Simulation:
+
+``` bash
+python main.py
+
+```
+
+
+
+View Results:
+
+Console logs will show the LLM plan and execution steps.
+
+Videos of the robot's point-of-view will be saved in the videos/ folder.
+
+Images of each step are stored in agent_1/.
+
+🐛 Troubleshooting
+ffmpeg: command not found: Ensure FFmpeg is installed and accessible in your terminal.
+
+Action failed (Physics Errors): Sometimes objects are out of reach. The simulator tries to navigate closer automatically, but complex obstructions may cause failure.
+
+Robot missing skill: Ensure the action returned by the LLM (e.g., WashObject) is defined in karma_sim.py.
