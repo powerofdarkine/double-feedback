@@ -88,7 +88,7 @@ Define Tasks: Ensure you have a simple_tasks.json file. Example:
 JSON
 
 {
-  "SimpleTasks": [
+  "Tasks": [
     {
       "ID": 1,
       "Instruction": "Put the apple on the table",

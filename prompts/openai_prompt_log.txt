@@ -1,0 +1,80 @@
+
+[Task Knowledge Background]
+You are a robotic planner in the AI2-THOR simulator.
+Scene: FloorPlan227
+Skills: [GoToObject, PickupObject, SliceObject, PutObject, OpenObject, CloseObject, SwitchOn, SwitchOff, ThrowObject]
+
+[Visible Entities]
+- ArmChair|-01.01|+00.03|+02.08 :: ArmChair @ (-1.01, 0.03, 2.08)
+- ArmChair|-01.58|+00.03|+03.30 :: ArmChair @ (-1.58, 0.03, 3.30)
+- Box|-02.36|+00.66|+00.31 :: Box @ (-2.36, 0.66, 0.31)
+- Cabinet|-02.02|+01.71|+00.32 :: Cabinet @ (-2.02, 1.71, 0.32)
+- Cabinet|-01.53|+01.87|+00.33 :: Cabinet @ (-1.53, 1.87, 0.33)
+- Chair|-06.21|+00.02|+02.52 :: Chair @ (-6.21, 0.02, 2.52)
+- Chair|-05.39|+00.02|+03.37 :: Chair @ (-5.39, 0.02, 3.37)
+- Chair|-05.41|+00.02|+01.78 :: Chair @ (-5.41, 0.02, 1.78)
+- Chair|-05.38|+00.02|+02.69 :: Chair @ (-5.38, 0.02, 2.69)
+- Chair|-06.30|+00.02|+01.67 :: Chair @ (-6.30, 0.02, 1.67)
+- CoffeeTable|-02.67|+00.03|+02.00 :: CoffeeTable @ (-2.67, 0.03, 2.00)
+- CreditCard|-02.73|+00.30|+02.35 :: CreditCard @ (-2.73, 0.30, 2.35)
+- DiningTable|-05.82|+00.03|+02.56 :: DiningTable @ (-5.82, 0.03, 2.56)
+- Drawer|-04.26|+00.23|+00.46 :: Drawer @ (-4.26, 0.23, 0.46)
+- Drawer|-02.68|+00.23|+00.46 :: Drawer @ (-2.68, 0.23, 0.46)
+- Drawer|-01.09|+00.23|+00.46 :: Drawer @ (-1.09, 0.23, 0.46)
+- Floor|-04.03|-00.01|+02.51 :: Floor @ (-4.03, -0.01, 2.51)
+- GarbageCan|-06.85|+00.02|+00.26 :: GarbageCan @ (-6.85, 0.02, 0.26)
+- HousePlant|-01.11|+00.32|+02.74 :: HousePlant @ (-1.11, 0.32, 2.74)
+- Laptop|-05.76|+00.66|+02.38 :: Laptop @ (-5.76, 0.66, 2.38)
+- Newspaper|-04.35|+00.48|+00.26 :: Newspaper @ (-4.35, 0.48, 0.26)
+- Painting|-05.77|+01.40|-00.03 :: Painting @ (-5.77, 1.39, -0.03)
+- Pillow|-01.57|+00.44|+03.30 :: Pillow @ (-1.57, 0.44, 3.30)
+- Plate|-05.57|+00.66|+01.70 :: Plate @ (-5.57, 0.66, 1.70)
+- RemoteControl|-02.30|+00.30|+02.06 :: RemoteControl @ (-2.30, 0.30, 2.06)
+- Shelf|-01.04|+01.00|+00.18 :: Shelf @ (-1.04, 1.00, 0.18)
+- Shelf|-01.78|+00.99|+00.18 :: Shelf @ (-1.78, 0.99, 0.18)
+- Shelf|-01.04|+01.32|+00.18 :: Shelf @ (-1.04, 1.32, 0.18)
+- Shelf|-00.81|+01.69|+00.19 :: Shelf @ (-0.81, 1.69, 0.19)
+- Shelf|-02.67|+00.61|+00.27 :: Shelf @ (-2.67, 0.61, 0.27)
+- Sofa|-03.33|+00.02|+03.63 :: Sofa @ (-3.33, 0.02, 3.63)
+- Statue|-05.86|+00.66|+02.79 :: Statue @ (-5.86, 0.66, 2.79)
+- Statue|-00.81|+01.56|+00.21 :: Statue @ (-0.81, 1.56, 0.21)
+- Television|-03.50|+01.51|+00.00 :: Television @ (-3.50, 1.51, 0.00)
+- Vase|-00.76|+00.94|+00.20 :: Vase @ (-0.76, 0.94, 0.20)
+- Vase|-01.35|+01.26|+00.23 :: Vase @ (-1.35, 1.26, 0.23)
+- Vase|-01.70|+00.93|+00.18 :: Vase @ (-1.70, 0.93, 0.18)
+- Cabinet|-04.18|+01.87|+05.03 :: Cabinet @ (-4.18, 1.87, 5.03)
+- Cabinet|-05.85|+01.33|+05.03 :: Cabinet @ (-5.85, 1.33, 5.03)
+- Cabinet|-03.70|+01.71|+05.03 :: Cabinet @ (-3.70, 1.71, 5.03)
+- Cabinet|-05.37|+01.17|+05.03 :: Cabinet @ (-5.37, 1.17, 5.03)
+- Chair|-06.25|+00.02|+03.43 :: Chair @ (-6.25, 0.02, 3.43)
+- Drawer|-06.33|+00.82|+05.00 :: Drawer @ (-6.32, 0.82, 5.00)
+- Drawer|-06.33|+00.51|+05.00 :: Drawer @ (-6.32, 0.51, 5.00)
+- Shelf|-03.94|+00.99|+05.17 :: Shelf @ (-3.94, 0.99, 5.17)
+- Shelf|-04.67|+01.00|+05.17 :: Shelf @ (-4.67, 1.00, 5.17)
+- Shelf|-04.90|+01.69|+05.17 :: Shelf @ (-4.90, 1.69, 5.17)
+- Shelf|-05.61|+00.45|+05.17 :: Shelf @ (-5.61, 0.44, 5.17)
+- Shelf|-04.67|+01.32|+05.17 :: Shelf @ (-4.67, 1.32, 5.17)
+- Statue|-04.84|+01.26|+05.15 :: Statue @ (-4.84, 1.26, 5.15)
+- Vase|-04.96|+00.94|+05.20 :: Vase @ (-4.96, 0.94, 5.20)
+- Vase|-05.71|+00.39|+05.14 :: Vase @ (-5.71, 0.39, 5.14)
+- Cabinet|-02.47|+01.33|+05.03 :: Cabinet @ (-2.47, 1.33, 5.03)
+- Cabinet|-01.98|+01.17|+05.03 :: Cabinet @ (-1.98, 1.17, 5.03)
+- Drawer|-02.94|+00.51|+05.00 :: Drawer @ (-2.94, 0.51, 5.00)
+- Drawer|-02.94|+00.82|+05.00 :: Drawer @ (-2.94, 0.82, 5.00)
+- Shelf|-03.19|+01.15|+05.17 :: Shelf @ (-3.19, 1.14, 5.17)
+- Painting|-00.97|+01.40|+05.27 :: Painting @ (-0.97, 1.40, 5.27)
+- FloorLamp|-00.37|+00.02|+04.99 :: FloorLamp @ (-0.37, 0.02, 4.99)
+- LightSwitch|+00.00|+01.19|+04.41 :: LightSwitch @ (0.00, 1.18, 4.41)
+- Window|+00.00|+01.25|+02.47 :: Window @ (0.00, 1.25, 2.47)
+- Window|+00.00|+01.25|+03.56 :: Window @ (0.00, 1.25, 3.56)
+- Window|+00.00|+01.25|+01.37 :: Window @ (0.00, 1.25, 1.37)
+
+[Task]
+Place keys in a box, and then put the box on the sofa, place a laptop on the desk, and then place keys on the desk, store the laptop inside the cabinet.
+
+[Instructions]
+1. Generate a plan strictly as triplets: (Robot, Skill, Object) > ...
+2. Use ONLY the objects listed above.
+3. If an object (like Apple) is not in the list, look for a container (Fridge, Cabinet) to open first.
+4. IMPORTANT: Do NOT turn off devices (SwitchOff/CloseObject) unless the task explicitly asks to "stop" or "turn off".
+5. Output ONLY the plan string.

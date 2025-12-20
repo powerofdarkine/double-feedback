@@ -1,0 +1,94 @@
+{
+  "Tasks": [
+    {
+      "FloorPlan":1,
+      "ID": 1,
+      "Goal Condition": "ON(apple, table): 1, INSIDE(tomato, sink): 1, TOGGLEON(faucet): 1, STATE(tomato, clean): 1",
+      "Instruction": "Place the apple on the table, wash a tomato." 
+    },{
+    "FloorPlan":416,
+    "ID": 2,
+    "Goal Condition": "INSIDE(toilet paper, trash): 1",
+    "Instruction": "Throw away an empty toilet paper roll."
+  },
+  {
+    "FloorPlan":224,
+    "ID": 3,
+    "Goal Condition": "SWITCHON(lamp): 1, ON(lamp,cellphone): 1",
+    "Instruction": "To use the lamp to see the cell phone. "
+  },
+  {
+    "FloorPlan": 1,
+    "ID": 4,
+    "Goal Condition": "ON(cup, table): 1",
+    "Instruction": "Put a cup on the table."
+  },
+  {
+    "FloorPlan": 224,
+    "ID": 5,
+    "Goal Condition": "SWITCHOFF(floorlamp): 1",
+    "Instruction": "Turn off the floor lamp."
+  },
+  {
+    "FloorPlan": 202,
+    "ID": 6,
+    "Goal Condition": "ON(book, table): 1",
+    "Instruction": "Put a book on the table."
+  },
+  {
+    "FloorPlan": 203,
+    "ID": 7,
+    "Goal Condition": "ON(bowl, table): 1",
+    "Instruction": "Put the bowl on the table."
+  },
+  {
+    "FloorPlan": 3,
+    "ID": 8,
+    "Goal Condition": "ON(pot, stove): 1",
+    "Instruction": "Put a pot on the stove."
+  },
+  {
+    "FloorPlan": 401,
+    "ID": 9,
+    "Goal Condition": "ON(soap, bathtub): 1",
+    "Instruction": "Get a soap from the bathtub."
+  },
+  {
+    "FloorPlan": 302,
+    "ID": 10,
+    "Goal Condition": "ON(cellphone, bed): 1",
+    "Instruction": "Put a cellphone on the bed."
+  },
+    {
+      "FloorPlan":422,
+      "ID": 11,
+      "Goal Condition": "ON(soapbar, cloth), INSIDE(plunger, cabinet), ON(soapbar,(-1.7, 0.8, 0.3))",
+      "Instruction": "put soapbar near the cloth, move a plunger to the cabinet, and then put the toiletries back where they belong"
+    },
+    {
+      "FloorPlan":2,
+      "ID": 12,
+      "Goal Condition": "ON(scoop, drawer): 1, ON(bottle, table): 1, INSIDE(ladles, fridge): 1, INSIDE(scoop, sink): 1",
+      "Instruction": "Pick up a scoop from the island, and then put it on the kitchen drawer. To gather two ladles and store them in the cabinet to the right of fridge. Pickup the the cutlery used for drinking soup and put it in the sink"
+    },
+    {
+      "FloorPlan":1,
+      "ID": 13,
+      "Goal Condition": "INSIDE(bread, fridge): 1, ON(bowl, desk): 1, INSIDE(bread, trash): 1, ON(bowl, counter): 1, INSIDE(apple, bowl): 1, INSIDE(bottle, fridge): 1",
+      "Instruction": "Put the bread in the fridge, take the bowl out and put it on the desk, put the food in a trash, place the bowl on the counter, put the apple in the bowl, put the container back in the fridge."
+    },
+    {
+      "FloorPlan":22,
+      "ID": 14,
+      "Goal Condition": "ON(cup, counter): 1, ON(knife, counter): 1, ON(apple, plate): 1, ON(plate, counter): 1, INSIDE(cup, sink): 1, INSIDE(knife, sink): 1",
+      "Instruction": "Put a brown cup and a butter knife in it on the counter, put an apple on the plate, and then put it on the counter, put tablewares in the sink."
+    },
+    {
+      "FloorPlan":227,
+      "ID": 15,
+      "Goal Condition": "INSIDE(keys, box): 1, ON(box, sofa): 1, STATE(laptop, desk): 1, ON(keys, desk): 1, INSIDE(laptop,cabinet)",
+      "Instruction": "Place keys in a box, and then put the box on the sofa, place a laptop on the desk, and then place keys on the desk, store the laptop inside the cabinet."
+    }
+    
+  ]
+}

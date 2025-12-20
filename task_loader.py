@@ -12,8 +12,7 @@ class TaskLoader:
             if os.path.exists(f_path):
                 with open(f_path, 'r') as f:
                     data = json.load(f)
-                    # Support both "SimpleTasks" and "tasks" keys
-                    tasks.extend(data.get("SimpleTasks", data.get("tasks", [])))
+                    tasks.extend(data.get("Tasks", data.get("tasks", [])))
         return tasks
 
     def parse_goal_condition(self, goal_str):
@@ -24,7 +23,6 @@ class TaskLoader:
         goals = []
         if not goal_str: return goals
 
-        # Split by comma
         parts = goal_str.split(',')
         
         for part in parts:

@@ -1,16 +1,5 @@
-# Ignore Virtual Environment (CRITICAL)
 venv/
-
-# Ignore python cache
 __pycache__/
-*.pyc
-
-# Ignore Generated Media
-agent_1/
+__pycache__ - Copy/
 videos/
-*.mp4
-*.png
-
-# Ignore API Keys
-config.py
-prompts/
+*.pyc

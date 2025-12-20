@@ -74,7 +74,6 @@ class ThorSimulator:
         pos = self.controller.last_event.metadata['agent']['position']
         return [pos['x'], pos['y'], pos['z']]
 
-    # --- KARMA NAVIGATION LOGIC ---
     def _closest_node(self, node, nodes):
         nodes_arr = np.array(nodes)
         dists = distance.cdist([node], nodes_arr)[0]
@@ -125,7 +124,6 @@ class ThorSimulator:
         crp = self._closest_node(dest_pos, self.reachable_positions)
         
         # 3. Move (Using ObjectNavExpertAction for smooth pathfinding)
-        # Note: We simulate the KARMA logic of "Move -> Rotate"
         print(f"Moving to {target_name} at {crp}")
         action = dict(action='ObjectNavExpertAction', position=dict(x=crp[0], y=crp[1], z=crp[2]))
         event = self.controller.step(action)
@@ -136,7 +134,6 @@ class ThorSimulator:
         
         return event.metadata['lastActionSuccess']
 
-    # --- KARMA OBJECT SKILLS ---
     
     def _interact(self, action_name, target_name):
         """Generic handler for Pick, Open, Close, Slice, Toggle."""
@@ -152,7 +149,7 @@ class ThorSimulator:
         # Map generic names to THOR actions
         thor_action = action_name
         if action_name == "Pick": thor_action = "PickupObject"
-        elif action_name == "Place": thor_action = "PutObject" # Requires special handling usually
+        elif action_name == "Place": thor_action = "PutObject" 
         elif action_name == "ToggleOn": thor_action = "ToggleObjectOn"
         elif action_name == "ToggleOff": thor_action = "ToggleObjectOff"
         elif action_name == "Slice": thor_action = "SliceObject"
